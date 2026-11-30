@@ -7,7 +7,6 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class MetrocoreApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(MetrocoreApplication.class, args);
-	}
+		SpringApplication.run(MetrocoreApplication.class, args
 
 }
